@@ -1,6 +1,6 @@
 # MACD Sell Screener Results
 
-_Last run: 2027-01-01 02:05 UTC_
+_Last run: 2027-01-02 02:13 UTC_
 
 ## Bearish crossovers (MACD crossed below signal line)
 
